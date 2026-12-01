@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "source": "Google Sheets — Application Materials",
   "categories": [
     "Cover letter",
@@ -18,23 +18,23 @@
   ],
   "views": {
     "all": {
-      "total": 585,
-      "postingCount": 143,
+      "total": 603,
+      "postingCount": 148,
       "counts": {
         "Cover letter": {
-          "required": 109,
-          "conditional": 0,
+          "required": 112,
+          "conditional": 2,
           "later": 0
         },
         "CV / résumé": {
-          "required": 117,
-          "conditional": 0,
+          "required": 121,
+          "conditional": 1,
           "later": 0
         },
         "References (contact information)": {
-          "required": 88,
+          "required": 89,
           "conditional": 1,
-          "later": 1
+          "later": 2
         },
         "Research statement": {
           "required": 33,
@@ -48,21 +48,21 @@
         },
         "Application format instructions": {
           "required": 32,
-          "conditional": 0,
+          "conditional": 1,
           "later": 0
         },
         "Reference letters": {
           "required": 6,
-          "conditional": 7,
+          "conditional": 8,
           "later": 16
         },
         "Transcripts": {
-          "required": 14,
-          "conditional": 3,
+          "required": 15,
+          "conditional": 5,
           "later": 8
         },
         "Research samples / publications": {
-          "required": 40,
+          "required": 41,
           "conditional": 5,
           "later": 2
         },

@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "scope": "unique postings by academic year; active and archived; statements in available original postings",
   "categories": [
     "Cover letter",
@@ -5087,6 +5087,136 @@
           "later": 0
         },
         "Teaching dossier / materials": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0195",
+      "url": "https://careers.lmunet.edu/postings/46439/print_preview",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "Transcripts": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "CV / résumé": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0196",
+      "url": "https://explore.jobs.ufl.edu/en-us/job/539018",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "References (contact information)": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Research samples / publications": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0197",
+      "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "References (contact information)": {
+          "required": 0,
+          "conditional": 0,
+          "later": 1
+        }
+      }
+    },
+    {
+      "id": "RAE-0198",
+      "url": "https://www.schooljobs.com/jobs/newprint/5556186",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Transcripts": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0199",
+      "url": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Transcripts": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Reference letters": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Application format instructions": {
           "required": 0,
           "conditional": 1,
           "later": 0

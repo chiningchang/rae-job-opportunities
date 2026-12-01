@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1275,6 +1275,51 @@
       "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
       "reviewedOn": "2026-11-27",
       "evidenceUrl": "https://www.higheredmilitary.com/jobs/details.cfm?JobCode=147064"
+    },
+    {
+      "url": "https://careers.lmunet.edu/postings/46439/print_preview",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-01",
+      "evidenceUrl": "https://careers.lmunet.edu/postings/46439/print_preview"
+    },
+    {
+      "url": "https://explore.jobs.ufl.edu/en-us/job/539018",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate with education and experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-01",
+      "evidenceUrl": "https://explore.jobs.ufl.edu/en-us/job/539018"
+    },
+    {
+      "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+      "category": "numeric",
+      "amount": "From $55,000",
+      "label": "Starting pay; period not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-01",
+      "evidenceUrl": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931"
+    },
+    {
+      "url": "https://www.schooljobs.com/jobs/newprint/5556186",
+      "category": "numeric",
+      "amount": "$24.00–$27.00 / hour",
+      "label": "Hourly pay range",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-01",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5556186"
+    },
+    {
+      "url": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+      "category": "numeric",
+      "amount": "$88,500–$110,600",
+      "label": "Starting pay range; period not explicitly stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-01",
+      "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview"
     }
   ]
 }

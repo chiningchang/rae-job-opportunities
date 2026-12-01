@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1637,6 +1637,51 @@
       "visaType": "",
       "evidenceUrl": "https://www.higheredmilitary.com/jobs/details.cfm?JobCode=147064",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "id": "RAE-0195",
+      "url": "https://careers.lmunet.edu/postings/46439/print_preview",
+      "status": "Not stated",
+      "note": "No sponsorship provision stated.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.lmunet.edu/postings/46439/print_preview",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "id": "RAE-0196",
+      "url": "https://explore.jobs.ufl.edu/en-us/job/539018",
+      "status": "Not stated",
+      "note": "No sponsorship provision stated.",
+      "visaType": "",
+      "evidenceUrl": "https://explore.jobs.ufl.edu/en-us/job/539018",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "id": "RAE-0197",
+      "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+      "status": "Not offered",
+      "note": "No H-1B or other employment visa sponsorship; not an E-Verify employer.",
+      "visaType": "H-1B",
+      "evidenceUrl": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "id": "RAE-0198",
+      "url": "https://www.schooljobs.com/jobs/newprint/5556186",
+      "status": "Not offered",
+      "note": "Employer explicitly does not support visa applications for employment.",
+      "visaType": "",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5556186",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "id": "RAE-0199",
+      "url": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+      "status": "Not offered",
+      "note": "Must already be authorized for full-time U.S. employment; employer cannot sponsor employment visas.",
+      "visaType": "",
+      "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+      "reviewedOn": "2026-12-01"
     }
   ]
 }

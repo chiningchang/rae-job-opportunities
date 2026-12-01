@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6038,6 +6038,176 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://www.higheredmilitary.com/jobs/details.cfm?JobCode=147064",
         "reviewedOn": "2026-11-27"
+      }
+    },
+    {
+      "id": "RAE-0195",
+      "position": "Director of Assessment and Outcomes; OPCVM",
+      "institution": "Lincoln Memorial University",
+      "url": "https://careers.lmunet.edu/postings/46439/print_preview",
+      "reviewedOn": "2026-12-01",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time staff; campus Orange Park. Posting S05518P.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.lmunet.edu/postings/46439/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-01"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "220631",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-01"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.lmunet.edu/postings/46439/print_preview",
+        "reviewedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "RAE-0196",
+      "position": "Postdoctoral Scholar - Research and Evaluation Methodology Program",
+      "institution": "University of Florida",
+      "url": "https://explore.jobs.ufl.edu/en-us/job/539018",
+      "reviewedOn": "2026-12-01",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Twelve-month time-limited postdoc, renewable subject to funding, performance and research needs; flexible start.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://explore.jobs.ufl.edu/en-us/job/539018",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-01"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "134130",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-01"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://explore.jobs.ufl.edu/en-us/job/539018",
+        "reviewedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "RAE-0197",
+      "position": "Institutional Research Analyst",
+      "institution": "University of Wisconsin Oshkosh",
+      "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+      "reviewedOn": "2026-12-01",
+      "appointment": {
+        "type": "Fixed-term staff",
+        "detail": "Annual fixed-term renewable, full-time academic staff. At least three in-person days weekly under current policy.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-01"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "240365",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-01"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Oshkosh-WI/Institutional-Research-Analyst_JR10016931",
+        "reviewedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "RAE-0198",
+      "position": "Institutional Research and Effectiveness Analyst",
+      "institution": "Jackson College",
+      "url": "https://www.schooljobs.com/jobs/newprint/5556186",
+      "reviewedOn": "2026-12-01",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time institutional research staff; limited discretionary Friday remote flexibility.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5556186",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-01"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "170444",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-01"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5556186",
+        "reviewedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "RAE-0199",
+      "position": "Director of Institutional Effectiveness and Research",
+      "institution": "Eastern Iowa Community Colleges",
+      "url": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+      "reviewedOn": "2026-12-01",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time administrative/professional staff, District Office in Davenport.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-01"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "153311",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-01"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview",
+        "reviewedOn": "2026-12-01"
       }
     }
   ]
