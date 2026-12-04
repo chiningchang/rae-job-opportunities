@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-01",
+  "reviewedOn": "2026-12-04",
   "scope": "unique postings by academic year; active and archived; statements in available original postings",
   "categories": [
     "Cover letter",
@@ -5219,6 +5219,141 @@
         "Application format instructions": {
           "required": 0,
           "conditional": 1,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0200",
+      "url": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Teaching dossier / materials": {
+          "required": 1,
+          "conditional": 1,
+          "later": 0
+        },
+        "References (contact information)": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0201",
+      "url": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Transcripts": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Other application statement": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Application format instructions": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0203",
+      "url": "https://www.schooljobs.com/jobs/newprint/5526569",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "Application format instructions": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "CV / résumé": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Transcripts": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "Other application statement": {
+          "required": 0,
+          "conditional": 1,
+          "later": 0
+        },
+        "References (contact information)": {
+          "required": 0,
+          "conditional": 0,
+          "later": 1
+        }
+      }
+    },
+    {
+      "id": "RAE-0204",
+      "url": "https://fvsu.applicantpro.com/jobs/3996300",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "Application format instructions": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        }
+      }
+    },
+    {
+      "id": "RAE-0205",
+      "url": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+      "review": "reviewed",
+      "itemization": "itemized",
+      "counts": {
+        "CV / résumé": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "Cover letter": {
+          "required": 1,
+          "conditional": 0,
+          "later": 0
+        },
+        "References (contact information)": {
+          "required": 1,
+          "conditional": 0,
           "later": 0
         }
       }

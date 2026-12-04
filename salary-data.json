@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-01",
+  "reviewedOn": "2026-12-04",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1320,6 +1320,51 @@
       "note": "Original pay period not inferred. Official full text verified.",
       "reviewedOn": "2026-12-01",
       "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview"
+    },
+    {
+      "url": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+      "category": "numeric",
+      "amount": "$70,000–$95,000",
+      "label": "Anticipated range; pay period not explicit",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-04",
+      "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education"
+    },
+    {
+      "url": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+      "category": "numeric",
+      "amount": "$107,626–$135,000",
+      "label": "Salaried range; pay period not explicit",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-04",
+      "evidenceUrl": "https://jobs.morainevalley.edu/postings/7745/print_preview"
+    },
+    {
+      "url": "https://www.schooljobs.com/jobs/newprint/5526569",
+      "category": "numeric",
+      "amount": "$93,921.12–$132,708.00 / year",
+      "label": "Explicit annual and monthly salary ranges",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-04",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5526569"
+    },
+    {
+      "url": "https://fvsu.applicantpro.com/jobs/3996300",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not verified",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-04",
+      "evidenceUrl": "https://fvsu.applicantpro.com/jobs/3996300"
+    },
+    {
+      "url": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not verified",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-04",
+      "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/"
     }
   ]
 }

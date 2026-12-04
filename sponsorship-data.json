@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-01",
+  "reviewedOn": "2026-12-04",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1682,6 +1682,51 @@
       "visaType": "",
       "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview",
       "reviewedOn": "2026-12-01"
+    },
+    {
+      "id": "RAE-0200",
+      "url": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "id": "RAE-0201",
+      "url": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+      "status": "Not offered",
+      "note": "Employer says the college does not offer sponsorships.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "id": "RAE-0203",
+      "url": "https://www.schooljobs.com/jobs/newprint/5526569",
+      "status": "Not offered",
+      "note": "Employer does not sponsor work authorization; authorization expected at submission.",
+      "visaType": "",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5526569",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "id": "RAE-0204",
+      "url": "https://fvsu.applicantpro.com/jobs/3996300",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://fvsu.applicantpro.com/jobs/3996300",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "id": "RAE-0205",
+      "url": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+      "reviewedOn": "2026-12-04"
     }
   ]
 }

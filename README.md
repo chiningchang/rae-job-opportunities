@@ -6,7 +6,7 @@ The collection supports students, alumni, and colleagues exploring faculty, post
 
 **Live job board:** https://chiningchang.github.io/rae-job-opportunities/
 
-**Job board last updated:** December 1, 2026
+**Job board last updated:** December 4, 2026
 
 ## About
 

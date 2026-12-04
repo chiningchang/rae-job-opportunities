@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-01",
+  "reviewedOn": "2026-12-04",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6208,6 +6208,176 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://eicc.peopleadmin.com/postings/3563/print_preview",
         "reviewedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "RAE-0200",
+      "position": "Visiting Assistant/Associate Professor of Research and Evaluation in Education",
+      "institution": "University of Massachusetts Lowell",
+      "url": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+      "reviewedOn": "2026-12-04",
+      "appointment": {
+        "type": "Non-tenure-track",
+        "detail": "One-year visiting appointment; possible extension; January 2027 start.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-04"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "166513",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-04"
+      },
+      "teaching": {
+        "asStated": "3–3 teaching load during the academic year",
+        "unit": "courses",
+        "period": "Academic year",
+        "standardized": "6 courses per academic year",
+        "annualCourses": 6,
+        "notes": "Explicit 3–3 academic-year load; ad separately describes teaching two to three doctoral-level courses each semester.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "RAE-0201",
+      "position": "Executive Director of Institutional Research, Planning and Effectiveness",
+      "institution": "Moraine Valley Community College",
+      "url": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+      "reviewedOn": "2026-12-04",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time, on site; occasional evenings and weekends.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-04"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "147378",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-04"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.morainevalley.edu/postings/7745/print_preview",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "RAE-0203",
+      "position": "Senior Institutional Research Analyst",
+      "institution": "Kern Community College District (Bakersfield College)",
+      "url": "https://www.schooljobs.com/jobs/newprint/5526569",
+      "reviewedOn": "2026-12-04",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Classified, 40 hours/week and 12 months/year.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5526569",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-04"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "109819",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-04"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5526569",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "RAE-0204",
+      "position": "Executive Director of the Office of Institutional Research, Planning, and Effectiveness (OIRPE)",
+      "institution": "Fort Valley State University",
+      "url": "https://fvsu.applicantpro.com/jobs/3996300",
+      "reviewedOn": "2026-12-04",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full time; generally office based.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://fvsu.applicantpro.com/jobs/3996300",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-04"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "139719",
+        "research": "Research Colleges and Universities",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-04"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://fvsu.applicantpro.com/jobs/3996300",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "RAE-0205",
+      "position": "Director of Institutional Effectiveness & Research",
+      "institution": "Tennessee Wesleyan University",
+      "url": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+      "reviewedOn": "2026-12-04",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full time; five-year federal Title III funding; individual appointment term not stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-04"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "221731",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-04"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/",
+        "reviewedOn": "2026-12-04"
       }
     }
   ]
