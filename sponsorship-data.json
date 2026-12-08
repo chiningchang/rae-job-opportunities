@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-04",
+  "reviewedOn": "2026-12-08",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1727,6 +1727,87 @@
       "visaType": "",
       "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/",
       "reviewedOn": "2026-12-04"
+    },
+    {
+      "id": "RAE-0207",
+      "url": "https://employment.unl.edu/postings/103612/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://employment.unl.edu/postings/103612/print_preview",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0208",
+      "url": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+      "status": "Not stated",
+      "note": "Supplemental screening asks if sponsorship is needed; policy not stated.",
+      "visaType": "",
+      "evidenceUrl": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0209",
+      "url": "https://www.ugajobsearch.com/postings/509743/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://www.ugajobsearch.com/postings/509743/print_preview",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0210",
+      "url": "https://jobs.charlotte.edu/postings/72391/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.charlotte.edu/postings/72391/print_preview",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0211",
+      "url": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0212",
+      "url": "https://jobs.ncsu.edu/postings/237966/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.ncsu.edu/postings/237966/print_preview",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0213",
+      "url": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+      "status": "Not offered",
+      "note": "Official text states no visa sponsorship and requires existing independent US work authorization.",
+      "visaType": "",
+      "evidenceUrl": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0214",
+      "url": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0215",
+      "url": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+      "status": "Not offered",
+      "note": "The announcement says sponsorship is not offered; full-time US work authorization required.",
+      "visaType": "",
+      "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+      "reviewedOn": "2026-12-08"
     }
   ]
 }

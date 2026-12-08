@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-04",
+  "reviewedOn": "2026-12-08",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1365,6 +1365,87 @@
       "note": "Original pay period not inferred. Official full text verified.",
       "reviewedOn": "2026-12-04",
       "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/"
+    },
+    {
+      "url": "https://employment.unl.edu/postings/103612/print_preview",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://employment.unl.edu/postings/103612/print_preview"
+    },
+    {
+      "url": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate with qualifications",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://ecu.peopleadmin.com/postings/98206/print_preview"
+    },
+    {
+      "url": "https://www.ugajobsearch.com/postings/509743/print_preview",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate with experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://www.ugajobsearch.com/postings/509743/print_preview"
+    },
+    {
+      "url": "https://jobs.charlotte.edu/postings/72391/print_preview",
+      "category": "numeric",
+      "amount": "$145,000–$160,000",
+      "label": "Posted range; pay period not explicitly stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://jobs.charlotte.edu/postings/72391/print_preview"
+    },
+    {
+      "url": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289"
+    },
+    {
+      "url": "https://jobs.ncsu.edu/postings/237966/print_preview",
+      "category": "numeric",
+      "amount": "$58,656–$70,000",
+      "label": "Anticipated range; pay period not explicitly stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://jobs.ncsu.edu/postings/237966/print_preview"
+    },
+    {
+      "url": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+      "category": "numeric",
+      "amount": "$65,000 / year starting",
+      "label": "Posted starting pay; separate $62,232–$88,745 classification range",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238"
+    },
+    {
+      "url": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+      "category": "numeric",
+      "amount": "$100,100–$143,800 / year",
+      "label": "Budgeted annual hiring range; full range $100,100–$187,500",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+      "category": "numeric",
+      "amount": "$79,874–$105,992 / year",
+      "label": "Contract increase effective Sep 1, 2026 in posting body",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-08",
+      "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d"
     }
   ]
 }

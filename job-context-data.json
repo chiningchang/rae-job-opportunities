@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-04",
+  "reviewedOn": "2026-12-08",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6378,6 +6378,312 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://www.tnwesleyan.edu/about/departments/human-resources/",
         "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "RAE-0207",
+      "position": "Research Assistant/Associate Professor",
+      "institution": "University of Nebraska–Lincoln",
+      "url": "https://employment.unl.edu/postings/103612/print_preview",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Non-tenure-track",
+        "detail": "12-month, non-tenure-leading research faculty appointment within UNL’s Buros Center.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://employment.unl.edu/postings/103612/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "181464",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://employment.unl.edu/postings/103612/print_preview",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0208",
+      "position": "Assistant Professor of Quantitative Psychology",
+      "institution": "East Carolina University",
+      "url": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Tenure-track",
+        "detail": "Tenure-track; Fall 2027 start; funding contingent. Graduate and undergraduate statistics; numerical load not stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "198464",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://ecu.peopleadmin.com/postings/98206/print_preview",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0209",
+      "position": "Postdoctoral Research Associate: STEM Education and AI Literacy",
+      "institution": "University of Georgia",
+      "url": "https://www.ugajobsearch.com/postings/509743/print_preview",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "On campus in Athens area. Listed anticipated start Nov 16, 2026 has passed; page still offers application and says open until filled.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.ugajobsearch.com/postings/509743/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "139959",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.ugajobsearch.com/postings/509743/print_preview",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0210",
+      "position": "Director of Predictive Analytics and Lead Data Scientist",
+      "institution": "University of North Carolina at Charlotte",
+      "url": "https://jobs.charlotte.edu/postings/72391/print_preview",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time staff; no ending date stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.charlotte.edu/postings/72391/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "199139",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.charlotte.edu/postings/72391/print_preview",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0211",
+      "position": "Postdoctoral Research Associate",
+      "institution": "Baylor University",
+      "url": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Two-year mentored postdoc. May teach STEM or teacher education when assigned; no numeric course load.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "223232",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22289",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0212",
+      "position": "Postdoctoral Research Scholar",
+      "institution": "North Carolina State University",
+      "url": "https://jobs.ncsu.edu/postings/237966/print_preview",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Full-time schedule with some travel; final deadline and numeric course load not stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.ncsu.edu/postings/237966/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "199193",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.ncsu.edu/postings/237966/print_preview",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0213",
+      "position": "Postdoctoral Associate for AI Education in the Disciplines",
+      "institution": "Cornell University",
+      "url": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Initial one-year term; possible extension. Jan–Jun 2027 start; all doctorate requirements by Jan 1.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "190415",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0214",
+      "position": "Associate Director, Institutional Research, Planning & Assessment",
+      "institution": "University of California, Santa Barbara",
+      "url": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time career staff. Secondary full source; direct campus listing returned an error page.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "110705",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.localjobnetwork.com/job/detail/88956673/Associate-Director-Institutional-Research-Planning-Assessment",
+        "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0215",
+      "position": "Institutional Research Manager / Senior Research Analyst",
+      "institution": "CUNY Graduate Center",
+      "url": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+      "reviewedOn": "2026-12-08",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time; hybrid subject to change. Secondary source for job ID 32423.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-08"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "190576",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-08"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
+        "reviewedOn": "2026-12-08"
       }
     }
   ]
