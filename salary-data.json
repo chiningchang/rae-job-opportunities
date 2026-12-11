@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-08",
+  "reviewedOn": "2026-12-11",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1446,6 +1446,51 @@
       "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
       "reviewedOn": "2026-12-08",
       "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d"
+    },
+    {
+      "url": "https://employment.unl.edu/postings/103670/print_preview",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-11",
+      "evidenceUrl": "https://employment.unl.edu/postings/103670/print_preview"
+    },
+    {
+      "url": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate with experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-11",
+      "evidenceUrl": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19"
+    },
+    {
+      "url": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+      "category": "numeric",
+      "amount": "$67,728–$121,890 annually",
+      "label": "$73,000–$89,500 hiring range; $67,728–$121,890 annual advertised range",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-11",
+      "evidenceUrl": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii"
+    },
+    {
+      "url": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+      "category": "numeric",
+      "amount": "$28.75–$42.16 hourly",
+      "label": "$28.75–$42.16 hourly",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-11",
+      "evidenceUrl": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist"
+    },
+    {
+      "url": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate based on qualifications and experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-11",
+      "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785"
     }
   ]
 }

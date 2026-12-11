@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-08",
+  "reviewedOn": "2026-12-11",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6684,6 +6684,176 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
         "reviewedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "RAE-0216",
+      "position": "Director, Buros Center for Testing",
+      "institution": "University of Nebraska–Lincoln",
+      "url": "https://employment.unl.edu/postings/103670/print_preview",
+      "reviewedOn": "2026-12-11",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Fiscal-year faculty appointment. Full professor with tenure or research full professor; up to 0.75 FTE administrative director assignment.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://employment.unl.edu/postings/103670/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-11"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "181464",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-11"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://employment.unl.edu/postings/103670/print_preview",
+        "reviewedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "RAE-0217",
+      "position": "Specialist - Research-Fixed Term",
+      "institution": "Michigan State University",
+      "url": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+      "reviewedOn": "2026-12-11",
+      "appointment": {
+        "type": "Fixed-term staff",
+        "detail": "Two-year, full-time fixed-term academic staff appointment; renewal conditional on funding and institutional approval.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-11"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "171100",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-11"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+        "reviewedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "RAE-0218",
+      "position": "Statistician III",
+      "institution": "Tri-County Technical College",
+      "url": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+      "reviewedOn": "2026-12-11",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time exempt staff; tenure and appointment term not stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-11"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "218885",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-11"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+        "reviewedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "RAE-0219",
+      "position": "Research Analyst Specialist - Survey Research and Compliance Reporting Specialist",
+      "institution": "Saint Paul College",
+      "url": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+      "reviewedOn": "2026-12-11",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time classified unlimited appointment; potential telework; salary and terms per applicable plan.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-11"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "175041",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-11"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+        "reviewedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "RAE-0220",
+      "position": "Executive Director of Institutional Data Strategy",
+      "institution": "University of Iowa",
+      "url": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+      "reviewedOn": "2026-12-11",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time Professional and Scientific appointment; primarily on campus, limited in-state remote work possible.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-11"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "153658",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-11"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+        "reviewedOn": "2026-12-11"
       }
     }
   ]

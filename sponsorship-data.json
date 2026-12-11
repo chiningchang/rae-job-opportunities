@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-08",
+  "reviewedOn": "2026-12-11",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1808,6 +1808,51 @@
       "visaType": "",
       "evidenceUrl": "https://www.indeed.com/viewjob?jk=86274fbbc81eef7d",
       "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "RAE-0216",
+      "url": "https://employment.unl.edu/postings/103670/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://employment.unl.edu/postings/103670/print_preview",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "RAE-0217",
+      "url": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.msu.edu/jobs/specialist-research-fixed-term-east-lansing-michigan-united-states-6f139de1-d859-4d48-a28f-5d16d68a3d19",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "RAE-0218",
+      "url": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://www.schooljobs.com/careers/tctc/jobs/5565424/statistician-iii",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "RAE-0219",
+      "url": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+      "status": "Not offered",
+      "note": "Employer text reproduced by the secondary source explicitly says no sponsorship or assumption of employment visas.",
+      "visaType": "",
+      "evidenceUrl": "https://simplify.jobs/p/c904c924-d781-4b62-b79d-4d33ad4e574e/Research-Analyst-Specialist",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "RAE-0220",
+      "url": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+      "status": "Not offered",
+      "note": "University states it will not sponsor work authorization for this role.",
+      "visaType": "",
+      "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
+      "reviewedOn": "2026-12-11"
     }
   ]
 }
