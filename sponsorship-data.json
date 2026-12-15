@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-11",
+  "reviewedOn": "2026-12-15",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1853,6 +1853,60 @@
       "visaType": "",
       "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
       "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "RAE-0221",
+      "url": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+      "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0222",
+      "url": "https://www.gwu.jobs/postings/129932/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://www.gwu.jobs/postings/129932/print_preview",
+      "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0223",
+      "url": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+      "status": "Not offered",
+      "note": "Secondary employer text explicitly says sponsorship unavailable now and in future; also states institution is not an E-Verify employer.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+      "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0224",
+      "url": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+      "status": "Not offered",
+      "note": "Secondary employer text explicitly states employment visa sponsorship is unavailable.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+      "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0225",
+      "url": "https://jobs.ncat.edu/postings/42442/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.ncat.edu/postings/42442/print_preview",
+      "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0226",
+      "url": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+      "status": "Not offered",
+      "note": "Employer explicitly says it is not sponsoring H-1B visas at this time; no statement about other visa classes.",
+      "visaType": "H-1B",
+      "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+      "reviewedOn": "2026-12-15"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-11",
+  "reviewedOn": "2026-12-15",
   "source": "Google Sheets — Application Materials",
   "categories": [
     "Cover letter",
@@ -18,21 +18,21 @@
   ],
   "views": {
     "all": {
-      "total": 671,
-      "postingCount": 166,
+      "total": 702,
+      "postingCount": 172,
       "counts": {
         "Cover letter": {
-          "required": 128,
+          "required": 133,
           "conditional": 3,
           "later": 0
         },
         "CV / résumé": {
-          "required": 137,
+          "required": 143,
           "conditional": 2,
           "later": 0
         },
         "References (contact information)": {
-          "required": 99,
+          "required": 103,
           "conditional": 1,
           "later": 5
         },
@@ -42,27 +42,27 @@
           "later": 0
         },
         "Teaching statement": {
-          "required": 32,
+          "required": 33,
           "conditional": 2,
           "later": 0
         },
         "Application format instructions": {
-          "required": 38,
-          "conditional": 1,
-          "later": 0
+          "required": 41,
+          "conditional": 3,
+          "later": 1
         },
         "Reference letters": {
           "required": 6,
-          "conditional": 8,
-          "later": 17
+          "conditional": 9,
+          "later": 19
         },
         "Transcripts": {
           "required": 15,
-          "conditional": 8,
+          "conditional": 9,
           "later": 9
         },
         "Research samples / publications": {
-          "required": 43,
+          "required": 44,
           "conditional": 5,
           "later": 2
         },
@@ -72,8 +72,8 @@
           "later": 0
         },
         "Other application statement": {
-          "required": 15,
-          "conditional": 8,
+          "required": 16,
+          "conditional": 9,
           "later": 4
         },
         "Service statement": {
@@ -82,8 +82,8 @@
           "later": 0
         },
         "Teaching dossier / materials": {
-          "required": 2,
-          "conditional": 4,
+          "required": 3,
+          "conditional": 5,
           "later": 0
         }
       }

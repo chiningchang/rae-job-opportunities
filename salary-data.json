@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-11",
+  "reviewedOn": "2026-12-15",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1491,6 +1491,60 @@
       "note": "Original pay period not inferred. Official full text verified.",
       "reviewedOn": "2026-12-11",
       "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785"
+    },
+    {
+      "url": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163"
+    },
+    {
+      "url": "https://www.gwu.jobs/postings/129932/print_preview",
+      "category": "numeric",
+      "amount": "$75,000–$80,000",
+      "label": "$75,000–$80,000; pay period not stated in posting",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://www.gwu.jobs/postings/129932/print_preview"
+    },
+    {
+      "url": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+      "category": "numeric",
+      "amount": "$67,000–$75,000",
+      "label": "$67,000–$75,000 as stated",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst"
+    },
+    {
+      "url": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+      "category": "numeric",
+      "amount": "$65,000 starting",
+      "label": "$65,000 starting; competitive and commensurate",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/"
+    },
+    {
+      "url": "https://jobs.ncat.edu/postings/42442/print_preview",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Commensurate with education and experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://jobs.ncat.edu/postings/42442/print_preview"
+    },
+    {
+      "url": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+      "category": "numeric",
+      "amount": "$69,750–$81,000 annually",
+      "label": "$69,750–$81,000 annually; $5,812.50–$6,750 monthly at 75%",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-15",
+      "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst"
     }
   ]
 }

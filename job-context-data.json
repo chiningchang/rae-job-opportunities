@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-11",
+  "reviewedOn": "2026-12-15",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6854,6 +6854,210 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://uiowa.referrals.selectminds.com/jobs/executive-director-of-institutional-data-strategy-51785",
         "reviewedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "RAE-0221",
+      "position": "BCAS- Renewable Contract Teaching Assistant Professor of Psychology - 531163",
+      "institution": "The University of Alabama",
+      "url": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Non-tenure-track",
+        "detail": "Full-time renewable contract starting August 2027; two openings across neuroscience and/or quantitative methods.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "100751",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/669/cw/en-us/job/531163/bcas-renewable-contract-teaching-assistant-professor-of-psychology-531163",
+        "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0222",
+      "position": "Teaching Assistant Professor of Psychological and Brain Sciences",
+      "institution": "George Washington University",
+      "url": "https://www.gwu.jobs/postings/129932/print_preview",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Non-tenure-track",
+        "detail": "Full-time renewable non-tenure-accruing appointment; initial three years, proposed Aug 1, 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.gwu.jobs/postings/129932/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "131469",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "7 courses per academic year (4/3)",
+        "unit": "courses",
+        "period": "Academic year",
+        "standardized": "7 courses per academic year",
+        "annualCourses": 7,
+        "notes": "Explicit 4/3 teaching load; one departmental service role also stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.gwu.jobs/postings/129932/print_preview",
+        "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0223",
+      "position": "Quantitative Research Analyst",
+      "institution": "Binghamton University, State University of New York",
+      "url": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time staff; campus search posting reference 00730, position 207310.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "196079",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.insidehighered.com/job/3585197/quantitative-research-analyst",
+        "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0224",
+      "position": "Postdoctoral Research Fellow Position: Amplify Literacy Learning in 4–5th grade classrooms",
+      "institution": "University of Missouri–Columbia",
+      "url": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "One year, possible second-year renewal; spring 2027 start as soon as available; annual school travel.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "178396",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.chronicle.com/job/38075540/fellow-post-doctoral/",
+        "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0225",
+      "position": "Postdoctoral Research Associate, Higher Education Data Analytics",
+      "institution": "North Carolina A&T State University",
+      "url": "https://jobs.ncat.edu/postings/42442/print_preview",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Full-time time-limited appointment through Jan 14, 2028; available January 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.ncat.edu/postings/42442/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "199102",
+        "research": "R2",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.ncat.edu/postings/42442/print_preview",
+        "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0226",
+      "position": "Senior Research Analyst",
+      "institution": "Bellingham Technical College",
+      "url": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+      "reviewedOn": "2026-12-15",
+      "appointment": {
+        "type": "Fixed-term staff",
+        "detail": "Grant/temporary; 75% (30 hours per week); estimated start Jan 16, 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-15"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "234696",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-15"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
+        "reviewedOn": "2026-12-15"
       }
     }
   ]
