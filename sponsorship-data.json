@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-15",
+  "reviewedOn": "2026-12-18",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1907,6 +1907,69 @@
       "visaType": "H-1B",
       "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
       "reviewedOn": "2026-12-15"
+    },
+    {
+      "id": "RAE-0227",
+      "url": "https://apply.interfolio.com/196176",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://apply.interfolio.com/196176",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0228",
+      "url": "https://jobs.tsu.edu/postings/12258/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.tsu.edu/postings/12258/print_preview",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0229",
+      "url": "https://jobs.odu.edu/postings/27658/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.odu.edu/postings/27658/print_preview",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0230",
+      "url": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0231",
+      "url": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0232",
+      "url": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+      "status": "Not offered",
+      "note": "Employer advertises no visa sponsorship for continued employment.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0233",
+      "url": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+      "reviewedOn": "2026-12-18"
     }
   ]
 }

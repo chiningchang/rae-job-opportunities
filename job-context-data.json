@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-15",
+  "reviewedOn": "2026-12-18",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -7058,6 +7058,244 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst",
         "reviewedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "RAE-0227",
+      "position": "Instructional Professor of Quantitative Methods in MAPSS (Open Rank)",
+      "institution": "The University of Chicago",
+      "url": "https://apply.interfolio.com/196176",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Career track teaching and advising; renewable initial three-year appointment beginning 2027–28; SEIU represented.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://apply.interfolio.com/196176",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "144050",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "4 courses per academic year",
+        "unit": "courses",
+        "period": "Academic year",
+        "standardized": "4 courses per academic year",
+        "annualCourses": 4,
+        "notes": "Explicit four courses annually, plus mentoring and service.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://apply.interfolio.com/196176",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0228",
+      "position": "Assistant Professor-Statistics & Research",
+      "institution": "Texas Southern University",
+      "url": "https://jobs.tsu.edu/postings/12258/print_preview",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Tenure-track",
+        "detail": "Full-time tenure-track faculty appointment in Educational Administration and Foundations.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.tsu.edu/postings/12258/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "229063",
+        "research": "R2",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.tsu.edu/postings/12258/print_preview",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0229",
+      "position": "Associate or Full Professor of Data Science — AI for Special Education and Accessibility",
+      "institution": "Old Dominion University",
+      "url": "https://jobs.odu.edu/postings/27658/print_preview",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Tenured",
+        "detail": "Tenured Associate or Full Professor in School of Data Science; coordinated with a separate Engineering search.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://jobs.odu.edu/postings/27658/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "232982",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.odu.edu/postings/27658/print_preview",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0230",
+      "position": "Director of Educational Effectiveness",
+      "institution": "Montgomery County Community College",
+      "url": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time administrative role with approved flexible option and intercampus travel.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "214111",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0231",
+      "position": "Director of Institutional Analysis for Student Success",
+      "institution": "University of Minnesota Duluth",
+      "url": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "100% appointment; posting lists faculty and P&A staff position type.",
+        "reviewStatus": "Verified from secondary full source",
+        "evidenceUrl": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "174233",
+        "research": "Research Colleges and Universities",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0232",
+      "position": "Postdoctoral Research Associate, Open Education",
+      "institution": "University of North Dakota",
+      "url": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Full-time remote, 40 hours per week; non-tenure-track postdoctoral appointment.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "200280",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+        "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0233",
+      "position": "Postdoctoral Scholar-Fixed Term",
+      "institution": "Michigan State University",
+      "url": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+      "reviewedOn": "2026-12-18",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "100% fixed-term postdoc; starts Jan 1, 2027; remote duties by agreement.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-18"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "171100",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-18"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+        "reviewedOn": "2026-12-18"
       }
     }
   ]

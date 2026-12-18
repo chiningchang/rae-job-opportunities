@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-15",
+  "reviewedOn": "2026-12-18",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1545,6 +1545,69 @@
       "note": "Original pay period not inferred. Official full text verified.",
       "reviewedOn": "2026-12-15",
       "evidenceUrl": "https://www.schooljobs.com/careers/btc/jobs/5540345/senior-research-analyst"
+    },
+    {
+      "url": "https://apply.interfolio.com/196176",
+      "category": "numeric",
+      "amount": "$77,946–$100,000",
+      "label": "$77,946–$100,000 as stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://apply.interfolio.com/196176"
+    },
+    {
+      "url": "https://jobs.tsu.edu/postings/12258/print_preview",
+      "category": "numeric",
+      "amount": "$62,274.50–$80,956.00",
+      "label": "$62,274.50–$80,956.00 hiring range; pay period not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://jobs.tsu.edu/postings/12258/print_preview"
+    },
+    {
+      "url": "https://jobs.odu.edu/postings/27658/print_preview",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://jobs.odu.edu/postings/27658/print_preview"
+    },
+    {
+      "url": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness",
+      "category": "numeric",
+      "amount": "$75,600 annually",
+      "label": "$75,600 annually",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://www.schooljobs.com/careers/mc3/jobs/5568808-0/director-of-educational-effectiveness"
+    },
+    {
+      "url": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/",
+      "category": "numeric",
+      "amount": "$105,815.20–$117,000 annually",
+      "label": "$105,815.20–$117,000 annually, dependent on qualifications",
+      "note": "Original pay period not inferred. Complete secondary source; official full body not certified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://jobs.chronicle.com/job/38078015/director-of-institutional-analysis-for-student-success/"
+    },
+    {
+      "url": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education",
+      "category": "numeric",
+      "amount": "$70,000+ annually",
+      "label": "$70,000+ annually dependent on experience",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/1132/cw/en-us/job/500048/postdoctoral-research-associate-open-education"
+    },
+    {
+      "url": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Original pay period not inferred. Official full text verified.",
+      "reviewedOn": "2026-12-18",
+      "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term"
     }
   ]
 }
