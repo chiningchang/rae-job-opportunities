@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-18",
+  "reviewedOn": "2026-12-22",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1608,6 +1608,51 @@
       "note": "Original pay period not inferred. Official full text verified.",
       "reviewedOn": "2026-12-18",
       "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term"
+    },
+    {
+      "url": "https://www.schooljobs.com/jobs/newprint/5582883",
+      "category": "numeric",
+      "amount": "$159,135–$203,103 annually",
+      "label": "Annual range",
+      "note": "Management salary schedule, Range 230.",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5582883",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://www.schooljobs.com/jobs/newprint/5583205",
+      "category": "non-numeric",
+      "amount": "",
+      "label": "Depends on qualifications",
+      "note": "Pay grade 354; no numeric amount disclosed.",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5583205",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+      "category": "numeric",
+      "amount": "$58,824",
+      "label": "Single figure",
+      "note": "Non-negotiable; posting gives no explicit pay period.",
+      "evidenceUrl": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Numeric salary is not stated.",
+      "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+      "category": "unverified",
+      "amount": "",
+      "label": "Not stated",
+      "note": "Numeric salary is not stated.",
+      "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+      "reviewedOn": "2026-12-22"
     }
   ]
 }

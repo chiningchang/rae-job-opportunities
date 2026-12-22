@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-18",
+  "reviewedOn": "2026-12-22",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1970,6 +1970,51 @@
       "visaType": "",
       "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
       "reviewedOn": "2026-12-18"
+    },
+    {
+      "id": "RAE-0234",
+      "url": "https://www.schooljobs.com/jobs/newprint/5582883",
+      "status": "Conditional or limited",
+      "note": "No H-1B sponsorship stated; other sponsorship not addressed.",
+      "visaType": "H-1B",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5582883",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "id": "RAE-0235",
+      "url": "https://www.schooljobs.com/jobs/newprint/5583205",
+      "status": "Not offered",
+      "note": "Employer does not sponsor H-1B or other work authorization visas for this position.",
+      "visaType": "H-1B; other work authorization visas",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5583205",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "id": "RAE-0236",
+      "url": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "id": "RAE-0237",
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+      "reviewedOn": "2026-12-22"
+    },
+    {
+      "id": "RAE-0238",
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+      "reviewedOn": "2026-12-22"
     }
   ]
 }

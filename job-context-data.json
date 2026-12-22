@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-18",
+  "reviewedOn": "2026-12-22",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -7296,6 +7296,176 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://careers.pageuppeople.com/mob/782/cw/en-us/job/525856/postdoctoral-scholarfixed-term",
         "reviewedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "RAE-0234",
+      "position": "Director, Institutional Effectiveness and Special Projects",
+      "institution": "Ohlone College",
+      "url": "https://www.schooljobs.com/jobs/newprint/5582883",
+      "reviewedOn": "2026-12-22",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time unrepresented management appointment; end date and tenure designation not stated.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5582883",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-22"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "120290",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-22"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5582883",
+        "reviewedOn": "2026-12-22"
+      }
+    },
+    {
+      "id": "RAE-0235",
+      "position": "Assessment and Evaluation Coordinator",
+      "institution": "Bowling Green State University",
+      "url": "https://www.schooljobs.com/jobs/newprint/5583205",
+      "reviewedOn": "2026-12-22",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time staff position, pay grade 354; tenure designation not stated.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5583205",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-22"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "201441",
+        "research": "R2",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-22"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5583205",
+        "reviewedOn": "2026-12-22"
+      }
+    },
+    {
+      "id": "RAE-0236",
+      "position": "Analyst, Institutional Research (Grant Funded)",
+      "institution": "Asheville-Buncombe Technical Community College",
+      "url": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+      "reviewedOn": "2026-12-22",
+      "appointment": {
+        "type": "Fixed-term staff",
+        "detail": "Full-time regular, 12-month annual schedule; starts Feb 15, 2027; grant funded through Sep 30, 2028.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-22"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "197887",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-22"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://abtcc.peopleadmin.com/postings/7957/print_preview",
+        "reviewedOn": "2026-12-22"
+      }
+    },
+    {
+      "id": "RAE-0237",
+      "position": "Postdoctoral Research Associate (Prudence Carter)",
+      "institution": "Brown University",
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+      "reviewedOn": "2026-12-22",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Initial two-year postdoctoral appointment; begins in 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-22"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "217156",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-22"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-prudence-carter",
+        "reviewedOn": "2026-12-22"
+      }
+    },
+    {
+      "id": "RAE-0238",
+      "position": "Postdoctoral Research Associate (John Diamond)",
+      "institution": "Brown University",
+      "url": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+      "reviewedOn": "2026-12-22",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Initial two-year postdoctoral appointment; begins in 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-22"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "217156",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-22"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
+        "reviewedOn": "2026-12-22"
       }
     }
   ]
