@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-22",
+  "reviewedOn": "2026-12-25",
   "entries": [
     {
       "url": "https://careers.fresnostate.edu/en-us/job/562337/psychology-quantitative-methods-assistant-professor",
@@ -1327,7 +1327,7 @@
       "amount": "$70,000–$95,000",
       "label": "Anticipated range; pay period not explicit",
       "note": "Original pay period not inferred. Official full text verified.",
-      "reviewedOn": "2026-12-04",
+      "reviewedOn": "2026-12-25",
       "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education"
     },
     {
@@ -1653,6 +1653,33 @@
       "note": "Numeric salary is not stated.",
       "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
       "reviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://apply.interfolio.com/197306",
+      "category": "numeric",
+      "amount": "$81,844 per year minimum",
+      "label": "Annual minimum",
+      "note": "Minimum under the full-time collective agreement.",
+      "evidenceUrl": "https://apply.interfolio.com/197306",
+      "reviewedOn": "2026-12-25"
+    },
+    {
+      "url": "https://www.schooljobs.com/jobs/newprint/5575406",
+      "category": "numeric",
+      "amount": "$82,975.08–$91,479.72 annually",
+      "label": "Annual range",
+      "note": "Also lists $6,914.59–$7,623.31 monthly; CFT-54.",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5575406",
+      "reviewedOn": "2026-12-25"
+    },
+    {
+      "url": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+      "category": "commensurate",
+      "amount": "",
+      "label": "Commensurate with experience",
+      "note": "No numeric figure disclosed.",
+      "evidenceUrl": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+      "reviewedOn": "2026-12-25"
     }
   ]
 }

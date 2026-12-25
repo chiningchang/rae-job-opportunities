@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-22",
+  "reviewedOn": "2026-12-25",
   "classification": "Carnegie 2025",
   "entries": [
     {
@@ -6215,14 +6215,14 @@
       "position": "Visiting Assistant/Associate Professor of Research and Evaluation in Education",
       "institution": "University of Massachusetts Lowell",
       "url": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
-      "reviewedOn": "2026-12-04",
+      "reviewedOn": "2026-12-25",
       "appointment": {
         "type": "Non-tenure-track",
-        "detail": "One-year visiting appointment; possible extension; January 2027 start.",
+        "detail": "One-year visiting appointment; possible extension; anticipated September 2027 start.",
         "reviewStatus": "Verified from official posting",
         "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
         "evidenceNote": "",
-        "reviewedOn": "2026-12-04"
+        "reviewedOn": "2026-12-25"
       },
       "institutionContext": {
         "control": "Public",
@@ -6241,7 +6241,7 @@
         "notes": "Explicit 3–3 academic-year load; ad separately describes teaching two to three doctoral-level courses each semester.",
         "reviewStatus": "Verified from official posting",
         "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
-        "reviewedOn": "2026-12-04"
+        "reviewedOn": "2026-12-25"
       }
     },
     {
@@ -7466,6 +7466,108 @@
         "reviewStatus": "Not stated in reviewed posting",
         "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
         "reviewedOn": "2026-12-22"
+      }
+    },
+    {
+      "id": "RAE-0239",
+      "position": "Assistant Teaching Professor in Clinical Psychology or Psychology",
+      "institution": "Tufts University",
+      "url": "https://apply.interfolio.com/197306",
+      "reviewedOn": "2026-12-25",
+      "appointment": {
+        "type": "Non-tenure-track",
+        "detail": "Full-time non-tenure-track; nine months, initial renewable two-year contract; starts Sep 1, 2027.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://apply.interfolio.com/197306",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-25"
+      },
+      "institutionContext": {
+        "control": "Private nonprofit",
+        "unitid": "168148",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-25"
+      },
+      "teaching": {
+        "asStated": "Six courses or the equivalent per academic year",
+        "unit": "courses",
+        "period": "Academic year",
+        "standardized": "6 courses per academic year",
+        "annualCourses": 6,
+        "notes": "Six courses or equivalent plus advising and service; reduced during the first two years.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://apply.interfolio.com/197306",
+        "reviewedOn": "2026-12-25"
+      }
+    },
+    {
+      "id": "RAE-0240",
+      "position": "Research and Planning Analyst",
+      "institution": "Pasadena City College",
+      "url": "https://www.schooljobs.com/jobs/newprint/5575406",
+      "reviewedOn": "2026-12-25",
+      "appointment": {
+        "type": "Not specified",
+        "detail": "Full-time staff; six-month probation; end date and tenure designation not stated.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5575406",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-25"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "121044",
+        "research": "No research designation",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-25"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5575406",
+        "reviewedOn": "2026-12-25"
+      }
+    },
+    {
+      "id": "RAE-0241",
+      "position": "Postdoctoral Scholar-Fixed Term",
+      "institution": "Michigan State University",
+      "url": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+      "reviewedOn": "2026-12-25",
+      "appointment": {
+        "type": "Not applicable (postdoctoral appointment)",
+        "detail": "Full-time fixed-term postdoctoral appointment; fieldwork in India, U.S. job based in East Lansing; start and appointment length not explicitly stated.",
+        "reviewStatus": "Verified from official posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+        "evidenceNote": "",
+        "reviewedOn": "2026-12-25"
+      },
+      "institutionContext": {
+        "control": "Public",
+        "unitid": "171100",
+        "research": "R1",
+        "version": "Carnegie 2025 (official public data file; campus UNITID matched)",
+        "evidenceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+        "reviewedOn": "2026-12-25"
+      },
+      "teaching": {
+        "asStated": "Not stated",
+        "unit": "",
+        "period": "",
+        "standardized": "",
+        "annualCourses": null,
+        "notes": "No numeric teaching load stated; this does not establish zero teaching.",
+        "reviewStatus": "Not stated in reviewed posting",
+        "evidenceUrl": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+        "reviewedOn": "2026-12-25"
       }
     }
   ]

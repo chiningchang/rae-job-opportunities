@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-22",
+  "reviewedOn": "2026-12-25",
   "scope": "active postings in current charts; archived records retained for history",
   "categories": [
     "Sponsorship available",
@@ -1690,7 +1690,7 @@
       "note": "No explicit sponsorship policy in the adopted announcement.",
       "visaType": "",
       "evidenceUrl": "https://careers.pageuppeople.com/822/lowell/en-us/job/530534/visiting-assistantassociate-professor-of-research-and-evaluation-in-education",
-      "reviewedOn": "2026-12-04"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "RAE-0201",
@@ -2015,6 +2015,33 @@
       "visaType": "",
       "evidenceUrl": "https://annenberg.brown.edu/about/opportunities/postdoctoral-research-associate-john-diamond",
       "reviewedOn": "2026-12-22"
+    },
+    {
+      "id": "RAE-0239",
+      "url": "https://apply.interfolio.com/197306",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://apply.interfolio.com/197306",
+      "reviewedOn": "2026-12-25"
+    },
+    {
+      "id": "RAE-0240",
+      "url": "https://www.schooljobs.com/jobs/newprint/5575406",
+      "status": "Not offered",
+      "note": "The district will not sponsor any visa applications; proof of U.S. work eligibility required.",
+      "visaType": "",
+      "evidenceUrl": "https://www.schooljobs.com/jobs/newprint/5575406",
+      "reviewedOn": "2026-12-25"
+    },
+    {
+      "id": "RAE-0241",
+      "url": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+      "status": "Not stated",
+      "note": "No explicit sponsorship policy in the adopted announcement.",
+      "visaType": "",
+      "evidenceUrl": "https://careers.pageuppeople.com/782/cw/en-us/job/526296",
+      "reviewedOn": "2026-12-25"
     }
   ]
 }

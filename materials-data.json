@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-22",
+  "reviewedOn": "2026-12-25",
   "source": "Google Sheets — Application Materials",
   "categories": [
     "Cover letter",
@@ -18,21 +18,21 @@
   ],
   "views": {
     "all": {
-      "total": 762,
-      "postingCount": 184,
+      "total": 776,
+      "postingCount": 187,
       "counts": {
         "Cover letter": {
-          "required": 143,
+          "required": 146,
           "conditional": 3,
           "later": 0
         },
         "CV / résumé": {
-          "required": 153,
+          "required": 156,
           "conditional": 2,
           "later": 0
         },
         "References (contact information)": {
-          "required": 105,
+          "required": 106,
           "conditional": 1,
           "later": 6
         },
@@ -42,7 +42,7 @@
           "later": 1
         },
         "Teaching statement": {
-          "required": 34,
+          "required": 35,
           "conditional": 3,
           "later": 0
         },
@@ -52,7 +52,7 @@
           "later": 2
         },
         "Reference letters": {
-          "required": 9,
+          "required": 10,
           "conditional": 10,
           "later": 19
         },
@@ -62,19 +62,19 @@
           "later": 11
         },
         "Research samples / publications": {
-          "required": 49,
+          "required": 50,
           "conditional": 5,
           "later": 3
         },
         "Teaching evaluations": {
-          "required": 5,
+          "required": 6,
           "conditional": 5,
           "later": 0
         },
         "Other application statement": {
-          "required": 17,
+          "required": 19,
           "conditional": 11,
-          "later": 4
+          "later": 5
         },
         "Service statement": {
           "required": 2,
